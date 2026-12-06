@@ -1,9 +1,7 @@
 --- ff_mcm: MCM page for FurnitureFuel: the Development tab with the log level and the version footer.
 
-ff_mcm = ff_mcm or {}
-
 if not xmcm then
-    ff_mcm.get_config = function() return nil end
+    function get_config() return nil end
     return
 end
 
@@ -16,7 +14,6 @@ local function _build_mcm_path(key)
 end
 
 cfg, get_config, load_config = xmcm.create_config("ff", defaults, _build_mcm_path)
-ff_mcm.get_config = get_config
 
 function on_mcm_load()
     return {

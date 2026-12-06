@@ -70,7 +70,7 @@ _ff_init.on_game_start: the xlibs and modded exes asserts -> the platform line t
 
 - `need_flicker` answers true during an emission or a vortex (`level_environment.get_light_flicker`).
   It also answers true with a live poltergeist or controller within 15 m of the lamp, found by `level.iterate_nearest`.
-- `turn_off_lamp` turns the lamp off one tick after binding when its record says off. It returns true, which ends the time event, only once it finds the lamp.
+- `turn_off_lamp` turns the lamp off one tick after binding when its record says off. It returns true, which ends the time event, also when the lamp is gone.
 
 Lifecycle of a binder:
 - Born at bind with `infinite_fuel = true` and the fuel from the record.

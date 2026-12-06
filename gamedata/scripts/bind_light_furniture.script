@@ -14,10 +14,10 @@ local math, time_global = math, time_global
 function turn_off_lamp(obj_id)
 	local obj = get_object_by_id(obj_id)
     if not (obj) then
-        return
+        return true
     end
     if not (obj.get_hanging_lamp) then
-        return
+        return true
     end
 
 	if not hf_obj_manager.get_data(obj_id).is_on then
