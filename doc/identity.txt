@@ -1,0 +1,4 @@
+summary   Infinite-fuel placeable lights for STALKER Anomaly. FurnitureFuel removes the fuel drain from Hideout Furniture lights (torch, gas lamp, light altar), so they never need kerosene, batteries, or gauss ammo. Visual effects and toggles preserved. Quality of life, engine-native, performant, save-safe.
+motto     none
+keywords  one change, infinite fuel lights, quality of life  (Damian 2026-09-19)
+essence   1 line, named in the readme. Lights stop consuming fuel and everything else stays untouched.
