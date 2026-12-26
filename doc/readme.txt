@@ -71,7 +71,7 @@ Drop:
 - Any other mod that overrides the light-furniture binder - this is a full-file replacement, so two of them collide and only the load-order winner runs.
 Everything else coexists, as long as it extends X-Ray and Anomaly and never overrides them.
 
-How It's Built:
+How It Is Built:
 
 The code and patterns are original, built on best practices from the best STALKER modders and on hands-on reverse-engineering of X-Ray and the Anomaly scripts.
 The design stays engine-native and minimal, with event-native pub/sub not polling, work spread across frames via deferred queues and rate limiters, and per-level caches replacing world scans.
