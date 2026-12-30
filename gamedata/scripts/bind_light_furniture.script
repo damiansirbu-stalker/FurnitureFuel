@@ -96,7 +96,7 @@ function placeable_light_wrapper:__init(obj) super(obj)
 	local data = hf_obj_manager.get_data(obj_id)
 
 	self.fuel = data and data.condition or 1
-	-- DAMIAN FIX: Force infinite fuel for ALL lights (player-placed and world objects)
+	-- Force infinite fuel for ALL lights (player-placed and world objects)
 	self.infinite_fuel = true
 	self.last_state = data and data.is_on or false
 
